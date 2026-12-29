@@ -16,14 +16,14 @@ Serve Windows 10 o 11 a 64 bit. Non servono i diritti di amministratore.
 ## Da sapere
 
 - Le password salvate restano cifrate sul tuo computer.
-- Questa versione non si aggiorna da sola: per una versione nuova si torna su questa pagina.
+- Dalla 3.0.1 il programma trova da solo gli aggiornamenti e chiede prima di installarli.
 
 ## Controllare il file
 
 SHA-256 dell'installatore:
 
 ```
-1a03ead6bcad9b76bee566c0b3d9fc9a14f8902280acad675e4f022f5a63500b
+806ac9f7dfddb45458adf9f524a9fc9a60612da590b9600d56219bebfc13d7f6
 ```
 
 I componenti di terze parti e le loro licenze sono in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
