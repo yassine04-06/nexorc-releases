@@ -1,0 +1,11 @@
+{
+  "version": "3.0.2",
+  "notes": "Prova dell'aggiornamento automatico: nessuna novità rispetto alla 3.0.1.",
+  "pub_date": "2026-12-29T15:23:07.253Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcjZ6VmdCVkJ1NFlBalNqZ1FxcExEUncvSHpqRVlOZ3BFSTE1MFBvK2dRb3ZSTllPdERvcDdVN3JPaEJCaC9VUFhXYXJBeVFqYk0zWWRjS1hpVys0R3RDdW9LazBpandBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU3NzUzCWZpbGU6TmV4b1JDIDMuMF8zLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246My4wLjIKZ3docmtwYzVMYUcxTnYxM29hMjZ4c0REb2tVNG0xbmdOWGpMeUlOT3U0anA0TEdXQUNqVjdqOHQ5T0MvTERqUVkvaXd6K3JrRGo4UEJUSHhXdkNYQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/yassine04-06/nexorc-releases/c27146c0ae3928db886d8ab55feba4775b173644/NexoRC-3.0-setup.exe"
+    }
+  }
+}
