@@ -1,0 +1,23 @@
+# A tag such as v3.1.0 becomes a Release with the installer of that commit. It is attached twice, so that GitHub
+# counts apart the downloads of people and those of installed programs that update themselves.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp Deskteca-setup.exe Deskteca-aggiornamento.exe
+          sha256sum Deskteca-setup.exe
+          gh release create "$GITHUB_REF_NAME" Deskteca-setup.exe Deskteca-aggiornamento.exe --verify-tag --latest \
+            --title "Deskteca ${GITHUB_REF_NAME#v}" \
+            --notes "Per installare Deskteca scarica **Deskteca-setup.exe**. L'altro file serve agli aggiornamenti automatici."
