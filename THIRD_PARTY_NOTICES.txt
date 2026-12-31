@@ -1,6 +1,6 @@
-NexoRC - third-party notices
+Deskteca - third-party notices
 
-NexoRC is built from the 998 packages counted here, the ones named in its lock files
+Deskteca is built from the 998 packages counted here, the ones named in its lock files
 (Rust crates, including those used only to build or test it, and the npm packages of the
 application). Each licence text is printed once, under the packages that carry it.
 
