@@ -8,6 +8,8 @@ Programma per Windows che riunisce in un posto solo le connessioni ai server e a
 clienti: SSH, desktop remoto (RDP), VNC, SFTP/FTP, Telnet, seriale, pannelli web, Proxmox, Docker e
 VPN, con schede cliente, mappe e schemi di rete.
 
+**[Sito di Deskteca](https://nexorc-dusky.vercel.app)**: funzioni, guide e [modello Excel per gli indirizzi IP](https://nexorc-dusky.vercel.app/modello-excel-indirizzi-ip).
+
 ## Installare
 
 1. Scarica **[Deskteca-setup.exe](https://github.com/yassine04-06/nexorc-releases/releases/latest/download/Deskteca-setup.exe)**.
