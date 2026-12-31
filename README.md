@@ -10,7 +10,7 @@ VPN, con schede cliente, mappe e schemi di rete.
 
 ## Installare
 
-1. Scarica **[Deskteca-setup.exe](https://github.com/yassine04-06/nexorc-releases/raw/main/Deskteca-setup.exe)**.
+1. Scarica **[Deskteca-setup.exe](https://github.com/yassine04-06/nexorc-releases/releases/latest/download/Deskteca-setup.exe)**.
 2. Aprilo. Il programma non è firmato, quindi Windows può mostrare un avviso: scegli
    **Ulteriori informazioni**, poi **Esegui comunque**.
 3. Al primo avvio scegli la password principale. **Conservala bene: senza, i dati non si possono recuperare.**
