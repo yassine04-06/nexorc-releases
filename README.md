@@ -1,3 +1,5 @@
+<img src="logo.png" width="160" alt="Logo di Deskteca">
+
 # Deskteca
 
 *Si chiamava NexoRC 3.0.*
