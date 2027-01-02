@@ -30,7 +30,7 @@ Serve Windows 10 o 11 a 64 bit. Non servono i diritti di amministratore.
 SHA-256 dell'installatore:
 
 ```
-9a237a727e3d8738cb030e20e02bf09263ddd6558aa8e79abc1f444f2c98336f
+115693341437ca75e7cba9b0e099ba34e4d0a2f1c0aef975d3f9ad10a06e90aa
 ```
 
 ## Problemi di sicurezza
